@@ -37,7 +37,7 @@ A minimal, sharp-cornered **Catppuccin Mocha** desktop rice built around [`vxwm`
 ## Installation
 
 ```sh
-git clone https://github.com
+git clone https://github.com/NyqNewWR/vxwm-catppuccin-rice.git
 cd vxwm-catppuccin-rice
 ./install.sh
 ```
