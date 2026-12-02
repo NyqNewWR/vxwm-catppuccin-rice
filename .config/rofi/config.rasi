@@ -1,0 +1,111 @@
+configuration {
+    modi: "drun,run,window";
+    font: "JetBrainsMono Nerd Font 8.5";
+    show-icons: true;
+    icon-theme: "breeze-dark";
+    display-drun: "APPS";
+    display-run: "CMD";
+    display-window: "WIN";
+    drun-display-format: "{name}";
+}
+
+* {
+    bg:      #11111bf2;
+    bg2:     #1e1e2e;
+    bg-sel:  #313244;
+    fg:      #cdd6f4;
+    dim:     #6c7086;
+    accent:  #cba6f7;
+    border:  #313244;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 380px;
+    dynamic: true;
+    background-color: @bg;
+    border:  #313244;
+    border-color: @border;
+    border-radius: 4px;
+    padding: 0px;
+}
+
+mainbox {
+    spacing: 0px;
+    children: [ inputbar, listview, mode-switcher ];
+}
+
+inputbar {
+    background-color: @bg2;
+    border:  #313244;
+    border-color: @border;
+    padding: 10px 12px;
+    spacing: 10px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    background-color: @accent;
+    text-color: @bg;
+    padding: 2px 6px;
+    border-radius: 2px;
+}
+
+entry {
+    placeholder: "filter...";
+    placeholder-color: @dim;
+}
+
+listview {
+    lines: 6;
+    dynamic: true;
+    fixed-height: false;
+    scrollbar: false;
+    padding: 6px;
+    spacing: 2px;
+}
+
+element {
+    padding: 6px 8px;
+    spacing: 10px;
+    border-radius: 3px;
+    orientation: horizontal;
+    children: [ element-icon, element-text ];
+}
+
+element-icon {
+    size: 20px;
+    vertical-align: 0.5;
+}
+
+element-text {
+    vertical-align: 0.5;
+}
+
+element selected {
+    background-color: @bg-sel;
+    text-color: @accent;
+    border:  #313244;
+    border-color: @accent;
+}
+
+element-text selected {
+    text-color: @accent;
+}
+
+mode-switcher {
+    background-color: @bg2;
+    border:  #313244;
+    border-color: @border;
+}
+
+button {
+    padding: 6px;
+    text-color: @dim;
+}
+
+button selected {
+    background-color: @bg-sel;
+    text-color: @accent;
+}

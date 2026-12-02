@@ -1,0 +1,28 @@
+{
+  "$schema": "https://github.com",
+  "display": {
+    "separator": " ❯ ",
+    "color": {
+      "keys": "blue",
+      "title": "red"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    { "type": "os",       "key": " OS      " },
+    { "type": "host",     "key": "   Host    " },
+    { "type": "kernel",   "key": " Kernel  " },
+    { "type": "uptime",   "key": "   Uptime  " },
+    { "type": "packages", "key": "   Pkgs    " },
+    { "type": "shell",    "key": " Shell   " },
+    { "type": "wm",       "key": " WM      " },
+    { "type": "terminal", "key": " Term    " },
+    { "type": "cpu",      "key": " CPU     " },
+    { "type": "gpu",      "key": "   GPU     " },
+    { "type": "memory",   "key": " RAM     " },
+    { "type": "disk",     "key": "   Disk    " },
+    "break",
+    "colors"
+  ]
+}

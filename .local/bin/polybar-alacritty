@@ -1,0 +1,13 @@
+#!/bin/sh
+WIN_ID=$(xdotool getactivewindow 2>/dev/null)
+[ -z "$WIN_ID" ] && exit 0
+
+CLASS=$(xprop -id "$WIN_ID" WM_CLASS 2>/dev/null)
+case "$CLASS" in
+  *Alacritty*|*alacritty*)
+    echo " Alacritty"
+    ;;
+  *)
+    echo ""
+    ;;
+esac

@@ -1,0 +1,10 @@
+#!/bin/sh
+if pgrep -x ffmpeg >/dev/null; then
+    pkill -INT -x ffmpeg
+    command -v notify-send >/dev/null && notify-send "Recording Saved" "Saved to ~/Videos"
+else
+    notify-send "Recording Started" "Press Super + r to stop" 2>/dev/null
+    ffmpeg -f x11grab -framerate 60 -video_size 1920x1080 -i :0.0 \
+           -c:v libx264 -preset ultrafast -crf 18 \
+           "/home/nyqq/Videos/rec_$(date +%Y%m%d_%H%M%S).mp4" >/dev/null 2>&1 &
+fi
